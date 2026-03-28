@@ -1,0 +1,10 @@
+/* App Styles - w3.css handles most styling */
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+}
